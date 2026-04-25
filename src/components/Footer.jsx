@@ -1,8 +1,8 @@
 function Footer(){
     return (
-        <div className="flex justify-center mt-5 text-gray-500">
-            <p className="">copyright 2026 Task App</p>
-        </div>
+        <footer className="flex justify-center mt-8 pt-6 border-t border-gray-200 text-gray-500">
+            <p className="text-sm">© 2026 Task Dashboard App. All rights reserved.</p>
+        </footer>
     );
 }
 export default Footer;

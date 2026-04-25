@@ -1,3 +1,26 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Custom styling for better appearance */
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: transparent !important;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+input[type="checkbox"] {
+    accent-color: rgb(37, 99, 235);
+}
+
+/* Smooth transitions */
+button {
+    @apply transition-all duration-200 ease-in-out;
+}
+
+/* Task list item hover effect */
+.task-item {
+    @apply transition-all duration-200 ease-in-out;
+}
